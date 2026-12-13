@@ -21,9 +21,12 @@ resources:
           default: ${var.schema}
 
       tasks:
-        - task_key: notebook_task
+        - task_key: customers360_refresh
           notebook_task:
             notebook_path: ../src/customers_360.ipynb
+        - task_key: transaction_summary
+          notebook_task:
+            notebook_path: ../src/transaction_summary.ipynb
 
       environments:
         - environment_key: default
